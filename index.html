@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07131c" />
+    <meta name="description" content="Défi Neon, un jeu de tir d’arcade en 3D." />
+    <title>Défi Neon — tir arcade</title>
+  </head>
+  <body>
+    <main id="game" aria-label="Jeu Défi Neon">
+      <div id="scene" aria-hidden="true"></div>
+      <header class="hud">
+        <div class="brand"><span class="brand-mark">N</span><div><strong>DÉFI NEON</strong><small>ARCADE RANGE</small></div></div>
+        <div class="hud-stat"><span>POINTS</span><strong id="score">0000</strong></div>
+        <div class="hud-stat"><span>SÉRIE</span><strong id="combo">×1</strong></div>
+        <div class="hud-stat timer"><span>TEMPS</span><strong id="timer">60</strong></div>
+      </header>
+      <div class="reticle" aria-hidden="true"><i></i><b></b><em></em></div>
+      <div class="status-pill" id="status" role="status">PRÊT</div>
+      <div class="bottom-hud"><span>OUTIL : <b>PULSEUR NOVA</b></span><span id="hint">Clique pour viser et tirer</span><span>MODE ARCADE · PHYSIQUE FICTIVE</span></div>
+      <section class="overlay" id="start-panel" aria-labelledby="panel-title">
+        <div class="panel-card">
+          <div class="eyebrow">SIMULATEUR DE RÉFLEXES</div>
+          <h1 id="panel-title">Défi <span>Neon</span></h1>
+          <p>Vise les cibles lumineuses et enchaîne les impacts avant la fin du chrono.</p>
+          <div class="instructions"><span>🖱️</span><div><strong>Souris</strong><small>Déplacer pour viser · clic pour tirer</small></div><span>⎋</span><div><strong>Échap</strong><small>Mettre en pause</small></div></div>
+          <p class="fiction-note">Jeu d’arcade : outil et physique entièrement fictifs, sans réglages de tir réels.</p>
+          <button class="primary-button" id="start-button">LANCER LA PARTIE <span>→</span></button>
+          <small class="fine-print">Aucun compte · aucune installation · fonctionne dans le navigateur</small>
+        </div>
+      </section>
+      <section class="overlay hidden" id="result-panel" aria-labelledby="result-title">
+        <div class="panel-card result-card">
+          <div class="eyebrow">PARTIE TERMINÉE</div>
+          <h2 id="result-title">Bien joué !</h2>
+          <div class="final-score"><span id="final-score">0</span><small>POINTS</small></div>
+          <p id="final-message">Ta meilleure série est enregistrée pour cette partie.</p>
+          <button class="primary-button" id="restart-button">REJOUER <span>↻</span></button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
